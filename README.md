@@ -1,0 +1,4 @@
+[BOM.csv](https://github.com/user-attachments/files/35955414/BOM.csv)
+Part,Type,Quantity,Unit price (CAD),Line total (CAD),Link,Vendor,Funding,Notes
+esp 32 s3,Part,1,13.89,13.89,"https://www.aliexpress.com/item/1005008556130457.html?spm=a2g0o.productlist.main.33.47a4388aK8x9rC&algo_pvid=35dd21a0-fe16-41fa-87fe-1464b486f934&algo_exp_id=35dd21a0-fe16-41fa-87fe-1464b486f934-32&pdp_ext_f=%7B""order""%3A""2086""%2C""spu_best_type""%3A""price""%2C""eval""%3A""1""%2C""fromPage""%3A""search""%7D&pdp_npi=6%40dis%21CAD%217.72%211.59%21%21%2135.23%217.25%21%400b15831117966045489026474e100b%2112000045695652676%21sea%21CA%210%21ABX%211%210%21n_tag%3A-29910%3Bd%3A53a5bace%3Bm03_new_user%3A-29895%3BpisId%3A5000000220104756&curPageLogUid=yW7LXD9uUyIH&utparam-url=scene%3Asearch%7Cquery_from%3A%7Cx_object_id%3A1005008556130457%7C_p_origin_prod%3A",Aliexpress,Grant,
+Total,,,,13.89,,,,
