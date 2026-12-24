@@ -25,3 +25,5 @@ Tested the new OV5640 camera and its live feed.
 - Different camera configurations.
 
 **Total time spent: 2h 30m**
+<img width="1282" height="963" alt="IMG_2960" src="https://github.com/user-attachments/assets/07564d29-edd0-478a-a8e0-bea10b5c7754" />
+
