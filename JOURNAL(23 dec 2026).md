@@ -23,4 +23,5 @@ Continued testing and troubleshooting the OV5640 camera. I found that heat gener
 
 **Total time spent: 2h**
 
+<img width="3024" height="4032" alt="IMG_2962" src="https://github.com/user-attachments/assets/e255b99f-7b66-45d0-bcb5-489dd4f1aa2a" />
 
